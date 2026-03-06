@@ -1,0 +1,234 @@
+/*
+* Estilo das Seções
+*/
+header {
+display:block;
+margin-bottom: 1px;
+}
+nav {
+display:block;
+width: 20%;
+float: left;
+}
+section {
+display:block;
+width: 70%;
+float: right;
+}
+/*
+* Estilo Geral
+*/
+body {
+background-color: #60A040;
+color: #F0E090;
+font-size: 16px;
+font-family: stoke, Lucida Bright, liberation;
+}
+a:link { color:#F0E0A0; text-decoration:none; }
+a:visited { color:#F0E080; text-decoration:none; }
+ol { line-height: 200%; }
+ul { line-height: 200%; }
+/*
+* Estilo do Header
+*/
+.ender {
+float: right;
+text-align: right;
+font-size: 14px;
+line-height: 140%;
+font-family: karla, verdana, ubuntu;
+}
+img.imgLogo {
+border-bottom: 4px solid #F0E090;
+margin-bottom: 6px;
+padding-bottom: 15px;
+}
+/*
+* Estilo da Seção de Apresentação
+*/
+div.apres {
+text-align: center;
+font-size: 16px;
+}
+/*
+* Estilo do Nav
+*/
+nav ul {
+color: #F0E090;
+line-height: 230%;
+margin-top: 40px;
+list-style-type: disc;
+}
+/*
+* Estilo da Seção de Cuidados
+*/
+.titulo {
+text-align: center;
+}
+.listaCuida {
+width: 380px;
+color: #3366BB;
+background-color: #FFFFBB;
+font-size: 13px;
+border: 2px solid #000000;
+
+margin: 10px auto 10px auto;
+padding: 10px 10px 10px 10px;
+list-style-type: square;
+padding-left: 45px;
+}
+.listaCuida ol {
+color: #3366BB;
+list-style-type: lower-alpha;
+}
+.listaCuida > li {
+    margin-bottom: 15px;
+}
+.preco {
+color: #C00000;
+}
+/*
+* Estilo da Seção de Produtos
+*/
+.tabProd {
+border-collapse: collapse;
+margin-top: 6px;
+font-size: 15px;
+background-color: #FFFFFF;
+color: #114499;
+font-family: karla, verdana, ubuntu;
+}
+.tabProd th {
+border: 2px solid #000000;
+padding: 6px 12px 6px 12px;
+}
+.tabProd td {
+border: 2px solid #000000;
+padding: 6px 12px 6px 12px;
+}
+.tabProd .linTH {
+color: #FFFFFF;
+background-color: #0077BB;
+text-align: center;
+vertical-align: middle;
+}
+.tabProd .colTH {
+color: #FFFFFF;
+background-color: #22AAEE;
+text-align: left;
+}
+.tabProd .imgPet {
+width: 40px;
+height: 40px;
+}
+.tabProd .imgProd {
+width: 90px;
+height: 90px;
+}
+/*
+* Estilo dos Formulários
+*/
+.divCompras {
+width: 540px;
+color: #2255AA;
+background-color: #FFFFBB;
+padding: 6px 6px 15px 6px;
+font-size: 12px;
+border: 2px solid #000000;
+margin: 20px auto;
+}
+.divCompras input, select{
+border-radius: 6px;
+border: 1px solid #999;
+padding: 4px;
+}
+/* 
+* Elementos do Formulário 
+*/
+.listaCompras {
+width: 210px;
+height: 160px;
+float: right;
+margin-top: 2px;
+margin-left: 10px;
+}
+.colLabSelProd {
+width: 230px;
+height: 40px;
+float: left;
+}
+.colSelProd {
+width: 160px;
+float: right;
+}
+.linhaProdSel {
+float: left;
+width: 220px;
+margin-bottom: 6px;
+}
+.elemEsq {
+float: left;
+display:block;
+}
+.elemDir {
+float: right;
+display:block;
+}
+.botoes {
+text-align: right;
+margin: 20px 10px 0px 10px;
+}
+/*
+* Fieldsets
+*/
+.fsEsq {
+float: left;
+display: inline;
+margin: 0px;
+}
+.fsDir {
+float: right;
+display: inline;
+margin: 0px;
+}
+/*
+* Inputs
+*/
+.inpGrande { width: 380px; }
+.inpMedio { width: 80px; }
+.inpNCC { width: 130px; }
+.inpTelef { width: 90px; }
+.inpEnder { width: 180px; height: 50px; }
+.numDD { width:30px; }
+.numQD { width:50px; }
+input[type="radio"] {
+accent-color: red;
+}
+/*
+* Estilo Elementos do Formulário
+*/
+.divLinha {
+width: 500px;
+margin-bottom: 6px;
+}
+
+.colLabCrd {
+width: 260px;
+height: 40px;
+float: left;
+}
+.colPri {
+float: left;
+width: 90px;
+display: block;
+}
+.colPriCompras {
+float: left;
+width: 86px;
+display: block;
+}
+.colPriPag {
+float: left;
+width: 250px;
+display: block;
+}
